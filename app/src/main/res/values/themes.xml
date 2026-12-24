@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Windows Phone dark messages app: black, white text, flat dialogs -->
+    <style name="Theme.Messages" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">#FF000000</item>
+        <item name="android:colorPrimaryDark">#FF000000</item>
+        <item name="android:colorAccent">#FFFFFFFF</item>
+        <item name="android:colorControlActivated">#FFFFFFFF</item>
+        <item name="android:windowBackground">#FF000000</item>
+        <item name="android:statusBarColor">#00000000</item>
+        <item name="android:navigationBarColor">#FF000000</item>
+        <item name="android:windowShowWallpaper">false</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:textColorPrimary">#FFFFFFFF</item>
+        <item name="android:textColorSecondary">#99FFFFFF</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:alertDialogTheme">@style/Theme.Messages.Dialog</item>
+    </style>
+
+    <style name="Theme.Messages.Dialog" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">#FFFFFFFF</item>
+        <item name="android:colorBackground">#FF1F1F1F</item>
+        <item name="android:windowBackground">@drawable/bg_dialog_metro</item>
+        <item name="android:textColorPrimary">#FFFFFFFF</item>
+        <item name="android:textColorSecondary">#99FFFFFF</item>
+    </style>
+</resources>
