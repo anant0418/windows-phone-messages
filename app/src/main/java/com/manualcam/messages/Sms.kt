@@ -271,7 +271,7 @@ object Alerts {
             .addRemoteInput(RemoteInput.Builder(AlertActions.KEY).setLabel("reply").build())
             .setSemanticAction(Notification.Action.SEMANTIC_ACTION_REPLY).setAllowGeneratedReplies(true).build())
         b.addAction(Notification.Action.Builder(null, "mark as read", act(AlertActions.READ))
-            .setSemanticAction(Notification.Action.SEMANTIC_ACTION_MARK_AS_READ).setShowsUserInterface(false).build())
+            .setSemanticAction(Notification.Action.SEMANTIC_ACTION_MARK_AS_READ).build())
         if (ctx.checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) == PackageManager.PERMISSION_GRANTED)
             ctx.getSystemService(NotificationManager::class.java).notify(thread.toInt(), b.build())
     }
